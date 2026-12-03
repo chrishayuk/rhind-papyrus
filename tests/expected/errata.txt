@@ -391,7 +391,7 @@ no-81 line 44 (No. 81): "'4 '16 this is of a hinu"; Chace: "The scribe omitted t
 
 Pointed out by an edition, on a line rhind does not check:
 table-2n-a line 7 (): Peet says (p. 38) that he corrected the fractional dots "without further comment" in these sums, so a dot
-table-2n-b line 2 (): Read from page images by a coding agent's sub-agent; no person checked it. See sources/notes/table-2n-b.md.
+table-2n-b line 2 (): Read from page images by a coding agent's sub-agent. See sources/notes/table-2n-b.md.
 table-2n-b line 9 (): dotted), then the part of n it gives (\ 6  '318  '6 = "6 times 53 is 318; '318 of 53 is '6").
 table-2n-b line 10 (): Dots are kept as Chace prints them. Chace (note to 2 ÷ 17): "in most of the multiplications carried through for
 table-2n-b line 11 (): the purpose of obtaining fractional multipliers ... the partial products are written without dots", so a figure
@@ -407,7 +407,7 @@ table-2n-b line 256 (2 ÷ 95): Chace: "The fractional dot may have existed on a 
 table-2n-b line 285 (2 ÷ 101): Chace n. 1: a stroke in black ink at the top of the fragment, "perhaps a low-placed dot between nys and 2 ... or possibly a stroke of the 2, although the 2 is everywhere red in these headings except in 2 divided by 3"
 table-2n-b line 292 (2 ÷ 101): Peet: [1  101], with "This step was perhaps omitted."; Peet has no third figure
 table-2n-b line 293 (2 ÷ 101): Chace: "This fraction has been omitted in Peet's text, page 47, but it appears on his Plates D and E."
-table-n10 line 2 (): Read from page images by a coding agent's sub-agent; no person checked it. See sources/notes/table-2n-b.md.
+table-n10 line 2 (): Read from page images by a coding agent's sub-agent. See sources/notes/table-2n-b.md.
 no-03 line 7 (No. 3): tick restored (Chace "[\2"; Peet the same); Chace fn 3: faint fractional dot on 5
 no-03 line 9 (No. 3): 30 for '30; Chace fn 4: "The scribe omitted the fractional dot."
 no-12 line 3 (No. 12): Chace: fractional dot omitted (9 for '9); '14 is the correction in lighter ink (Peet); Chace: "he started with both '9 and '14"
